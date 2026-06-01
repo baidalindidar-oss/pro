@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мастер-класс для 9-классников</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <a href="#hero" class="logo">PRO<span>QUEST</span></a>
+    <nav>
+      <a href="#about">Программа</a>
+      <a href="#benefits">Польза</a>
+      <a href="#mentor">Спикер</a>
+      <a href="#register">Регистрация</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#register" class="btn btn--cta btn--nav js-scroll-register">Зарегистрируйся сейчас</a>
+  </header>
+
+  <main class="page-main">
+    <section class="hero section-order-hero" id="hero">
+      <div class="hero__content">
+        <p class="pixel-label">ПРОФОРИЕНТАЦИОННЫЙ МАСТЕР-КЛАСС</p>
+        <h1>Прокачай будущую профессию в игровом формате</h1>
+        <p>
+          Узнай, как выбрать направление после 9 класса, попробуй себя в реальных задачах
+          и получи персональный маршрут развития.
+        </p>
+        <a href="#register" class="btn btn--cta js-scroll-register">Зарегистрируйся сейчас</a>
+      </div>
+      <div class="hero__pixel-grid" aria-hidden="true">
+        <div class="pixel-card floating">LEVEL UP</div>
+        <div class="pixel-card floating delay">SKILL: CAREER</div>
+        <div class="pixel-sprite pixel-sprite--star"></div>
+      </div>
+    </section>
+
+    <section class="section section-order-about" id="about">
+      <h2>Что будет на мастер-классе</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">🎮</span>
+          <h3>Квест по профессиям</h3>
+          <p>Пройдешь интерактивные задания и поймешь, какие направления тебе ближе.</p>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">🧩</span>
+          <h3>Разбор реальных кейсов</h3>
+          <p>Соберешь мини-проект, как это делают специалисты в IT, дизайне и медиа.</p>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">🗺️</span>
+          <h3>План развития</h3>
+          <p>Получишь пошаговый план: какие навыки качать уже сейчас и где практиковаться.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-order-benefits" id="benefits">
+      <h2>Что получит участник</h2>
+      <div class="cards cards--benefits">
+        <article class="card card--highlight">
+          <h3>+100 к уверенности</h3>
+          <p>Станет понятнее, как выбрать профиль обучения и не потеряться в вариантах.</p>
+        </article>
+        <article class="card card--highlight">
+          <h3>Чек-лист навыков</h3>
+          <p>Список конкретных soft и hard skills, которые нужны в востребованных профессиях.</p>
+        </article>
+        <article class="card card--highlight">
+          <h3>Бонус-материалы</h3>
+          <p>Гайд по бесплатным курсам, олимпиадам и сообществам для старта карьеры.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--mentor section-order-mentor" id="mentor">
+      <h2>Кто проводит</h2>
+      <div class="mentor">
+        <div class="mentor__avatar" aria-hidden="true">👾</div>
+        <div>
+          <h3>Алексей Ким</h3>
+          <p>
+            Карьерный консультант и наставник школьных проектных команд. 8 лет помогает подросткам
+            выбирать направления и поступать в сильные образовательные программы.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--register section-order-register" id="register">
+      <h2>Регистрация</h2>
+      <p class="section-lead">Заполни форму — и мы пришлем подтверждение на e-mail.</p>
+      <form id="registrationForm" class="register-form" novalidate>
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" placeholder="Например, Айдана" autocomplete="name" />
+        <small class="field-error" id="nameError" aria-live="polite"></small>
+
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="example@mail.com" autocomplete="email" />
+        <small class="field-error" id="emailError" aria-live="polite"></small>
+
+        <label for="grade">Класс</label>
+        <select id="grade" name="grade">
+          <option value="">Выберите класс</option>
+          <option value="9A">9А</option>
+          <option value="9B">9Б</option>
+          <option value="9C">9В</option>
+        </select>
+        <small class="field-error" id="gradeError" aria-live="polite"></small>
+
+        <button type="submit" class="btn btn--cta">Зарегистрируйся сейчас</button>
+        <p class="trust-text">🔒 Ваши данные защищены.</p>
+
+        <div id="formAlert" class="form-alert" role="alert" aria-live="assertive" hidden></div>
+      </form>
+    </section>
+
+    <section class="section section-order-faq" id="faq">
+      <h2>FAQ</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Сколько длится мастер-класс?</summary>
+          <p>Около 2 часов с перерывом и интерактивной частью.</p>
+        </details>
+        <details>
+          <summary>Нужна ли специальная подготовка?</summary>
+          <p>Нет, достаточно интереса и желания попробовать новое.</p>
+        </details>
+        <details>
+          <summary>Участие платное?</summary>
+          <p>Нет, участие бесплатное, но количество мест ограничено.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section--game section-order-game">
+      <h2>Мини-игра: поймай идеи</h2>
+      <p>Нажми старт и собери как можно больше идей за 15 секунд!</p>
+      <div class="game-panel">
+        <button type="button" id="startGameBtn" class="btn">Старт</button>
+        <span>Счет: <strong id="score">0</strong></span>
+        <span>Время: <strong id="timer">15</strong></span>
+      </div>
+      <div class="game-area" id="gameArea">
+        <button type="button" id="target" class="target" aria-label="Поймай идею">💡</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-order-footer" id="contacts">
+    <div class="footer__brand-block">
+      <p class="footer__brand">PROQUEST</p>
+      <p class="footer__tagline">Промо-сайт мастер-класса для школьников</p>
+    </div>
+    <div class="footer__contacts">
+      <p class="footer__contacts-title">Контакты</p>
+      <a href="mailto:hello@proquest-school.kz">hello@proquest-school.kz</a>
+      <a href="tel:+77001234567">+7 (700) 123-45-67</a>
+    </div>
+  </footer>
+
+  <div id="successToast" class="toast toast--success" role="status" aria-live="polite" hidden>
+    <span class="toast__icon" aria-hidden="true">✓</span>
+    <span class="toast__text">Регистрация прошла успешно</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
